@@ -227,7 +227,8 @@ var defaultOptions = {
     kind: OptionKind.WORKER
   },
   workerSrc: {
-    value: "../build/pdf.worker.js",
+    //value: "../build/pdf.worker.js",
+	value: "//iblogbox.github.io/js/pdfviewer/2.14.13/pdf.worker.js", //edit
     kind: OptionKind.WORKER
   }
 };
@@ -242,7 +243,8 @@ var defaultOptions = {
     kind: OptionKind.VIEWER
   };
   defaultOptions.sandboxBundleSrc = {
-    value: "../build/pdf.sandbox.js",
+    //value: "../build/pdf.sandbox.js",
+	value: "//iblogbox.github.io/js/pdfviewer/2.14.13/pdf.sandbox.js", //edit
     kind: OptionKind.VIEWER
   };
   defaultOptions.renderer.kind += OptionKind.PREFERENCE;

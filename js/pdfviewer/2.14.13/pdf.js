@@ -7413,7 +7413,8 @@ var PDFWorkerUtil = {
 {
   if (_is_node.isNodeJS && typeof require === "function") {
     PDFWorkerUtil.isWorkerDisabled = true;
-    PDFWorkerUtil.fallbackWorkerSrc = "./pdf.worker.js";
+    //PDFWorkerUtil.fallbackWorkerSrc = "./pdf.worker.js";
+	PDFWorkerUtil.fallbackWorkerSrc = "//iblogbox.github.io/js/pdfviewer/2.14.13/pdf.worker.js"; //edit
   } else if ((typeof document === "undefined" ? "undefined" : _typeof(document)) === "object") {
     var _document, _document$currentScri;
 
