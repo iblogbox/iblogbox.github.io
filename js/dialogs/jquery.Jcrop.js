@@ -398,8 +398,8 @@
             support[events[i]] = isSupported;
           }
 		  //alert(support.touchstart && support.touchend && support.touchmove); //edit
-		  //return true;
-          return support.touchstart && support.touchend && support.touchmove;
+		  return true;
+          //return support.touchstart && support.touchend && support.touchmove;
         }
         catch(err) {
           return false;
